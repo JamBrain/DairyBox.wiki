@@ -6,3 +6,6 @@
 
 ## PHP 5.6 (PHP 7.0)
 - ??
+
+## Ubuntu 14.04 (Ubuntu 14.04)
+- **USING SAME VERSION**
