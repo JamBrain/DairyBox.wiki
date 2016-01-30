@@ -1,15 +1,17 @@
-## Apache 2.X (OpenLiteSpeed)
-- ??
+Here are a list of known issues with the VM, given that it doesn't run the same software as the server.
 
-## MySQL 5.5 (MariaDB 10.1)
+## **VM:** Apache 2.X (**Server:** OpenLiteSpeed 1.4.x)
+- `.htaccess` files have no effect on main server
+
+## **VM:** MySQL 5.5 (**Server:** MariaDB 10.1.x)
 - `DATETIME DEFAULT CURRENT_TIMESTAMP` was added in MySQL 5.6.5
 
-## PHP 5.6 (PHP 7.0)
+## **VM:** PHP 5.6 (**Server:** PHP 7.0.x)
 - Missing Features: http://php.net/manual/en/migration70.new-features.php
   - Additional Type Declarations (int, float, string, bool)
   - Return Type Declarations (all)
   - Null coalesce operator `$_GET['user'] ?? 'nobody'`
   - intdiv
 
-## Ubuntu 14.04 (Ubuntu 14.04)
-- **USING SAME VERSION**
+## **VM:** Ubuntu 14.04 (**Server:** Ubuntu 14.04.x)
+- Using same version. No known issues.
