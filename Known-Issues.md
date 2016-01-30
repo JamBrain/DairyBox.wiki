@@ -1,4 +1,4 @@
-Here are a list of known issues with the VM, given that it doesn't run the same software as the server.
+Here are a list of known issues with the DairyBox VM, given that it doesn't run the same software as the server.
 
 ## **VM:** Apache 2.X (**Server:** OpenLiteSpeed 1.4.x)
 - `.htaccess` files have no effect on main server
