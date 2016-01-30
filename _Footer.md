@@ -1,1 +1,1 @@
-http://dev.ludumdare.com
+More resources at [dev.ludumdare.com](http://dev.ludumdare.com)
