@@ -8,6 +8,8 @@ These issues are given that it doesn't run the same software as the server.
 ## *VM:* MySQL 5.5 (*Server:* MariaDB 10.1.x)
 - `DATETIME DEFAULT CURRENT_TIMESTAMP` was added in MySQL 5.6.5
 
+**NOTE:** This will be updated. Other issues came up during Ludum Dare 34 that required MariaDB. Fortunately, installing MariaDB only required uninstalling MySQL and installing MariaDB. At this time the changes have not been applied to the Vagrant setup script.
+
 ## *VM:* PHP 5.6 (*Server:* PHP 7.0.x)
 - Missing Features: http://php.net/manual/en/migration70.new-features.php
   - Additional Type Declarations (int, float, string, bool)
