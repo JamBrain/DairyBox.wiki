@@ -10,7 +10,9 @@ ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
 
 Then push enter after every prompt.
 
-This creates `~/.ssh/id_rsa` (private key) and `~/.ssh/id_rsa.pub` (public key). You want the `.pub`.
+This creates `~/.ssh/id_rsa` (private key) and `~/.ssh/id_rsa.pub` (public key). 
+
+You want the `.pub`.
 
 ```bash
 cat ~/.ssh/id_rsa.pub
