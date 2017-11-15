@@ -15,7 +15,7 @@ Debian setup be similar. See: https://github.com/nodesource/distributions#debins
 # Install latest versions of PHP
 sudo add-apt-repository -y ppa:ondrej/php
 sudo apt update
-sudo apt-get install php7.0 php7.0-mbstring php7.0-xml
+sudo apt install php7.0 php7.0-mbstring php7.0-xml
 
 # Install Image and Video/GIF Manipulation Tools
 sudo add-apt-repository -y ppa:mc3man/trusty-media
@@ -28,7 +28,7 @@ sudo apt install make
 
 # Install Node.js (note you may need to uninstall it first for this to work)
 curl -sL https://deb.nodesource.com/setup_9.x | sudo -E bash -
-sudo apt-get install -y nodejs
+sudo apt install -y nodejs
 
 # Install Node packages
 cd www
