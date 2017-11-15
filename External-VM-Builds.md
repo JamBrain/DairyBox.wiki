@@ -1,0 +1,44 @@
+Building outside the VM requires a much more setup. That said, building outside the VM cuts your build times in half. Plus if you have more than 2 CPU cores available to you, you can use them all (unlike Virtualbox that actually gets worse the more cores you use).
+
+Some of the things you need:
+
+* PHP 7.x with MBString and XML addons
+* Node.js
+* GNU Make
+* Image and video manipulation command-line tools
+* A Unix compatible environment
+
+## Ubuntu
+Debian setup be similar. See: https://github.com/nodesource/distributions#debinstall
+
+```sh
+# Install latest versions of PHP
+sudo add-apt-repository -y ppa:ondrej/php
+sudo apt update
+sudo apt-get install php7.0 php7.0-mbstring php7.0-xml
+
+# Install Image and Video/GIF Manipulation Tools
+sudo add-apt-repository -y ppa:mc3man/trusty-media
+sudo add-apt-repository -y ppa:jamedjo/ppa
+sudo apt update
+sudo apt install ffmpeg imagemagick pngquant gifsicle webp
+
+# Install Other Tools
+sudo apt install make
+
+# Install Node.js
+curl -sL https://deb.nodesource.com/setup_9.x | sudo -E bash -
+sudo apt-get install -y nodejs
+
+# Install Node packages
+cd www
+npm install
+```
+That should be everything you need to install.
+
+Then simply navigate to your version of the `ludumdare/www` folder in bash, and run `make`.
+
+## Windows
+
+## Mac
+TODO: that wacky package manager whose name I forget
