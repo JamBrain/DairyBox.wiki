@@ -39,6 +39,9 @@ That should be everything you need to install.
 Then simply navigate to your version of the `ludumdare/www` folder in bash, and run `make`.
 
 ## Windows
+See [wiki/Running-Dairybox-on-Linux-Subsystem-for-Windows](https://github.com/ludumdare/dairybox/wiki/Running-Dairybox-on-Linux-Subsystem-for-Windows)
 
 ## Mac
-TODO: that wacky package manager whose name I forget
+TODO: that wacky package manager whose name I forget.
+
+Hey, let us know if you mac. We want to fill this in too.
