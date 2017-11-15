@@ -4,6 +4,7 @@ Some of the things you need:
 
 * PHP 7.x with MBString and XML addons
 * Node.js
+* GIT
 * GNU Make
 * Image and video manipulation command-line tools
 * A Unix compatible environment
