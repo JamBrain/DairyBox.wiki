@@ -42,8 +42,12 @@ Then simply:
 * run `make clean` (if you were previously working in the VM)
 * finally, run `make`
 
+You can benchmark the speed of your builds by using `time make`.
+
 ## Windows
 See [wiki/Running-Dairybox-on-Linux-Subsystem-for-Windows](https://github.com/ludumdare/dairybox/wiki/Running-Dairybox-on-Linux-Subsystem-for-Windows)
+
+After you finish installation, return here and follow the **Ubuntu** instructions above.
 
 ## Mac
 TODO: that wacky package manager whose name I forget.
