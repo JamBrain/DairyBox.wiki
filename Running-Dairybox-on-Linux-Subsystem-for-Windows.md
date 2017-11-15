@@ -53,9 +53,35 @@ With that, your Vagrant install is ready to go.
 
 More details: https://www.vagrantup.com/docs/other/wsl.html
 
-# Install the dev tools
+# Install the dev tools locally
 
+See the Ubuntu instructions here: [wiki/External-VM-Builds](https://github.com/ludumdare/dairybox/wiki/External-VM-Builds#ubuntu)
 
+# Installing Dairybox
+With the tools installed and ready to go, you're almost ready to start installing. 
 
-## Where to Install?
-You're nearly ready to follow 
+There's just one last thing: **Where to install it?**
+
+For stability, Microsoft strongly discourages you from changing files found inside the Linux filesystem from Windows ([see this](https://blogs.msdn.microsoft.com/commandline/2016/11/17/do-not-change-linux-files-using-windows-apps-and-tools/)). Instead, they recommend you change Windows files from Linux.
+
+Create a place to work. I would recommend making a Work folder on your C drive, but you can do whatever you want here.
+
+```bash
+# Make a directory on the C drive for work (alternatively,
+# browse to your C drive, right-click and create a folder)
+mkdir /mnt/c/Work
+
+# Create a symlink to it from your home folder, for easy access
+ln -s /mnt/c/Work Work
+
+# You can now use ~/Work as a shortcut to the Work folder
+cd ~/Work
+```
+
+Now go to that folder and begin the regular installation procedure.
+
+(Link to that here)
+
+You will likely want to create an SSL certificate, for easy commits to your private repo.
+
+(Link to that here)
