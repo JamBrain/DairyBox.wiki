@@ -1,4 +1,4 @@
-Building outside the VM requires a much more setup. That said, building outside the VM cuts your build times in half. Plus if you have more than 2 CPU cores available to you, you can use them all (unlike Virtualbox that actually gets worse the more cores you use).
+Building outside the VM requires a much more setup. That said, building outside the VM tends to cut your build time in half. Plus if you have more than 2 CPU cores available to you, you can use them all (unlike Virtualbox that actually gets worse the more cores you use).
 
 Some of the things you need:
 
