@@ -14,7 +14,7 @@ In short, you need:
 
 Once finished, you'll have to start up and wait a bit longer for **Ubuntu** to finish setting itself up. Once it's ready, using it is no different than any other Ubuntu server.
 
-## Double Vagrant
+# Double Vagrant
 To use Dairybox on LSW, you actually need to install Vagrant both inside your LSW **Ubuntu** installation, and on Windows itself. You need to keep your versions of Vagrant in sync. Say, if you ever upgrade one, you need to upgrade the other.
 
 Downloads are here: https://www.vagrantup.com/downloads.html
@@ -53,3 +53,9 @@ With that, your Vagrant install is ready to go.
 
 More details: https://www.vagrantup.com/docs/other/wsl.html
 
+# Install the dev tools
+
+
+
+## Where to Install?
+You're nearly ready to follow 
