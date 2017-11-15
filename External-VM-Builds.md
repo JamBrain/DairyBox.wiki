@@ -26,7 +26,7 @@ sudo apt install ffmpeg imagemagick pngquant gifsicle webp
 # Install Other Tools
 sudo apt install make
 
-# Install Node.js
+# Install Node.js (note you may need to uninstall it first for this to work)
 curl -sL https://deb.nodesource.com/setup_9.x | sudo -E bash -
 sudo apt-get install -y nodejs
 
