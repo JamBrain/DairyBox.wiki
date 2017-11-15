@@ -36,7 +36,11 @@ npm install
 ```
 That should be everything you need to install.
 
-Then simply navigate to your version of the `ludumdare/www` folder in bash, and run `make`.
+Then simply:
+
+* navigate to your `ludumdare/www` folder in bash
+* run `make clean` (if you were previously working in the VM)
+* finally, run `make`
 
 ## Windows
 See [wiki/Running-Dairybox-on-Linux-Subsystem-for-Windows](https://github.com/ludumdare/dairybox/wiki/Running-Dairybox-on-Linux-Subsystem-for-Windows)
