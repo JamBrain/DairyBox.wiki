@@ -27,3 +27,14 @@ Or simply:
 3. In the sidebar click SSH and GPG Keys
 
 And add it by giving it a name, and pasting the public key.
+
+Now you'll be able to use the recommended installation procedure, and commit changes to your personal repo without a password.
+
+```bash
+cd www
+git init
+git remote add origin git@github.com:YOUR-USER-NAME-ON-GIT/ludumdare.git
+git remote add upstream https://github.com/ludumdare/ludumdare.git
+git fetch
+git checkout -t origin/master
+```
