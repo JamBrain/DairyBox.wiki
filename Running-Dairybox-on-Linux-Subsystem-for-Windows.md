@@ -6,6 +6,7 @@ https://msdn.microsoft.com/en-us/commandline/wsl/install-win10
 
 In short, you need:
 
+* A few hours (thanks Windows Update)
 * To upgrade Windows 10 to the absolute latest version
 * To open PowerShell as an Administrator, and execute the following command
   * `Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux`
