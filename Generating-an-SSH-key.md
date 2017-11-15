@@ -1,4 +1,4 @@
-Instructions: https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/
+Instructions: [help.github.com/.../generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/)
 
 Or put simply:
 
@@ -16,7 +16,7 @@ cat ~/.ssh/id_rsa.pub
 
 Copy that to the clipboard. The next step is to install the key.
 
-Instructions: https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/
+Instructions: [help.github.com/.../adding-a-new-ssh-key-to-your-github-account/](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/)
 
 Or simply:
 
