@@ -35,8 +35,10 @@ Now you'll be able to use the recommended installation procedure, and commit cha
 ```bash
 cd www
 git init
-git remote add origin git@github.com:YOUR-USER-NAME-ON-GIT/ludumdare.git
+git remote add origin git@github.com:YOUR-USER-NAME-ON-GITHUB/ludumdare.git
 git remote add upstream https://github.com/ludumdare/ludumdare.git
 git fetch
 git checkout -t origin/master
 ```
+
+Be sure to change `YOUR-USER-NAME-ON-GITHUB` to your username on GitHub.
