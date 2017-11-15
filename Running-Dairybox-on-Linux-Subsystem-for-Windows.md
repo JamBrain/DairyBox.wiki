@@ -1,4 +1,4 @@
-The **Linux Subsystem for Windows** (LSW) is a new Windows 10 feature from Microsoft. It replaces clumsier compatibility layer solutions from decades past like Cygwin and MSys with a full Linux compatible kernel running on Windows. As a result, the same Linux binaries and Linux distros you run on your servers or VMs now run natively on Windows via LSW. No, this is not a joke.
+The **Linux Subsystem for Windows** (LSW) is a new Windows 10 feature from Microsoft. It replaces clumsier compatibility layer solutions from decades past like Cygwin and MSys with a full Linux compatible kernel running on Windows. As a result, the same Linux binaries and Linux distros you run on your servers or VMs now run natively on Windows via LSW. No joke.
 
 Setup is a bit involved. You can find detailed instructions here:
 
