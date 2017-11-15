@@ -48,9 +48,11 @@ You can benchmark the speed of your builds by using `time make`.
 For a complete set of build options, see: https://github.com/ludumdare/ludumdare
 
 ## Windows
-See [wiki/Running-Dairybox-on-Linux-Subsystem-for-Windows](https://github.com/ludumdare/dairybox/wiki/Running-Dairybox-on-Linux-Subsystem-for-Windows)
+This is rather advanced, but if you have Windows 10, see [wiki/Running-Dairybox-on-Linux-Subsystem-for-Windows](https://github.com/ludumdare/dairybox/wiki/External-VM-Builds-on-Linux-Subsystem-for-Windows)
 
 After you finish installation, return here and follow the **Ubuntu** instructions above.
+
+If you're using an earlier version of Windows, you're on your own. We recommend you stick with the VM. Cygwin has poor package management by today's standards, and the Git Bash shell only ships with the essentials.
 
 ## Mac
 TODO: that wacky package manager whose name I forget.
