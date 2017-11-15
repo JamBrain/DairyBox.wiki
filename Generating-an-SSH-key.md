@@ -26,4 +26,4 @@ Or simply:
 2. Click Settings
 3. In the sidebar click SSH and GPG Keys
 
-And add it.
+And add it by giving it a name, and pasting the public key.
