@@ -44,6 +44,8 @@ Then simply:
 
 You can benchmark the speed of your builds by using `time make`.
 
+For a complete set of build options, see: https://github.com/ludumdare/ludumdare
+
 ## Windows
 See [wiki/Running-Dairybox-on-Linux-Subsystem-for-Windows](https://github.com/ludumdare/dairybox/wiki/Running-Dairybox-on-Linux-Subsystem-for-Windows)
 
