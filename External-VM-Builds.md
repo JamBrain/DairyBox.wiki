@@ -19,9 +19,6 @@ sudo apt update
 sudo apt install php7.0 php7.0-mbstring php7.0-xml
 
 # Install Image and Video/GIF Manipulation Tools
-sudo add-apt-repository -y ppa:mc3man/trusty-media
-sudo add-apt-repository -y ppa:jamedjo/ppa
-sudo apt update
 sudo apt install ffmpeg imagemagick pngquant gifsicle webp
 
 # Install Other Tools
