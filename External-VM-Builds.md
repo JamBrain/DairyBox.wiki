@@ -9,14 +9,13 @@ Some of the things you need:
 * Image and video manipulation command-line tools
 * A Unix compatible environment
 
-## Ubuntu
+## Ubuntu 18.04
 Debian setup be similar. See: https://github.com/nodesource/distributions#debinstall
 
 ```sh
 # Install latest versions of PHP
-sudo add-apt-repository -y ppa:ondrej/php
 sudo apt update
-sudo apt install php7.0 php7.0-mbstring php7.0-xml
+sudo apt install php7.1 php7.1-mbstring php7.1-xml
 
 # Install Image and Video/GIF Manipulation Tools
 sudo apt install ffmpeg imagemagick pngquant gifsicle webp
@@ -32,6 +31,7 @@ sudo apt install -y nodejs
 cd www
 npm install
 ```
+
 That should be everything you need to install.
 
 Then simply:
@@ -43,6 +43,16 @@ Then simply:
 You can benchmark the speed of your builds by using `time make`.
 
 For a complete set of build options, see: https://github.com/ludumdare/ludumdare
+
+### Ubuntu 16.04 (Legacy)
+If you're running on Ubuntu 16.04, you may need to install some older packages.
+
+```
+# Install latest versions of PHP
+sudo add-apt-repository -y ppa:ondrej/php
+sudo apt update
+sudo apt install php7.1 php7.1-mbstring php7.1-xml
+```
 
 ## Windows
 This is rather advanced, but if you have Windows 10, see [wiki/Running-Dairybox-on-Linux-Subsystem-for-Windows](https://github.com/ludumdare/dairybox/wiki/External-VM-Builds-on-Linux-Subsystem-for-Windows)
