@@ -47,12 +47,13 @@ For a complete set of build options, see: https://github.com/ludumdare/ludumdare
 ### Ubuntu 16.04 (Legacy)
 If you're running on Ubuntu 16.04, you may need to install some older packages.
 
-```
+```sh
 # Install latest versions of PHP
 sudo add-apt-repository -y ppa:ondrej/php
 sudo apt update
 sudo apt install php7.1 php7.1-mbstring php7.1-xml
 ```
+That said, you should consider upgrading soon. Even though 16.04 is an LTS release, we've been finding that some packages/repos for 16.04 support have been disappearing (such as ImageMagick).
 
 ## Windows
 This is rather advanced, but if you have Windows 10, see [wiki/Running-Dairybox-on-Linux-Subsystem-for-Windows](https://github.com/ludumdare/dairybox/wiki/External-VM-Builds-on-Linux-Subsystem-for-Windows)
