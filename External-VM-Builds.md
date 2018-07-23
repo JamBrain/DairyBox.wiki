@@ -23,7 +23,7 @@ sudo apt install ffmpeg imagemagick pngquant gifsicle webp
 # Install Other Tools
 sudo apt install make git
 
-# Install Node.js (note you may need to uninstall it first for this to work)
+# Install latest Node.js (note you may need to uninstall it first for this to work)
 curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
 sudo apt install -y nodejs
 
